@@ -1,0 +1,22 @@
+# MODIFIEZ CES LIGNES DANS VOTRE FICHIER .env
+
+# Ligne 35: Remplacez par VOTRE email Gmail
+MAIL_USERNAME=votre.email@gmail.com
+
+# Ligne 36: Remplacez par VOTRE mot de passe d'application Gmail
+MAIL_PASSWORD=votre_mot_de_passe_app
+
+# INSTRUCTIONS:
+# 1. Allez sur https://myaccount.google.com/security
+# 2. Activez "Authentification 2 facteurs"
+# 3. Cliquez sur "Mots de passe des applications"
+# 4. Créez un mot de passe pour "AutoPark"
+# 5. Copiez le mot de passe de 16 caractères
+# 6. Mettez à jour les 2 lignes ci-dessus
+
+# EXEMPLE:
+# MAIL_USERNAME=jean.dupont@gmail.com
+# MAIL_PASSWORD=abcd efgh ijkl mnop
+
+# Après modification, redémarrez votre serveur:
+# php artisan serve

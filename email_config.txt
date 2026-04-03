@@ -1,0 +1,19 @@
+# CONFIGURATION EMAIL GMAIL SIMPLE
+# Copiez ce contenu dans votre fichier .env
+
+# Configuration Gmail
+MAIL_DRIVER=smtp
+MAIL_HOST=smtp.gmail.com
+MAIL_PORT=587
+MAIL_USERNAME=votre_email@gmail.com
+MAIL_PASSWORD=votre_mot_de_passe_application
+MAIL_ENCRYPTION=tls
+MAIL_FROM_ADDRESS=votre_email@gmail.com
+MAIL_FROM_NAME=AutoPark
+
+# Instructions:
+# 1. Allez sur https://myaccount.google.com/security
+# 2. Activez l'authentification 2 facteurs
+# 3. Créez un mot de passe d'application
+# 4. Remplacez votre_email@gmail.com et votre_mot_de_passe_application ci-dessus
+# 5. Redémarrez votre serveur Laravel: php artisan serve

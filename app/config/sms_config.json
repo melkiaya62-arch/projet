@@ -1,0 +1,10 @@
+{
+    "phone_number": "",
+    "description": "Num\u00e9ro de t\u00e9l\u00e9phone pour recevoir les SMS de Auto Park",
+    "instructions": [
+        "1. Entrez votre num\u00e9ro de t\u00e9l\u00e9phone (8 chiffres pour Tunisie)",
+        "2. Exemples: 55123456 (Ooredoo), 40123456 (Orange), 22123456 (Tunisie Telecom)",
+        "3. Sauvegardez le fichier",
+        "4. Les SMS seront envoy\u00e9s vers ce num\u00e9ro"
+    ]
+}
